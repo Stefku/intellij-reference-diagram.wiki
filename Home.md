@@ -8,3 +8,7 @@ Get PsiClass:
 ```
 JavaPsiFacade.getInstance(project).findClass("com.example.package", GlobalSearchScope.allScope(project))
 ```
+Get PsiMethods by name and resolve their types:
+```
+aClass.findMethodsByName("method1", true)[1].getParameterList().getParameters()[0].getType()
+```
