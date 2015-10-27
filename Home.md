@@ -2,11 +2,11 @@ Welcome to the intellij-reference-diagram wiki!
 
 # Notes for Plugin Dev
 ## Get PsiElement from Project with FQN
-given FQN = "com.example.package#methodName(parameter)"
+given FQN = "com.example.package.ClassName#methodName(parameter)"
 
 Get PsiClass:
 ```
-JavaPsiFacade.getInstance(project).findClass("com.example.package", GlobalSearchScope.allScope(project))
+JavaPsiFacade.getInstance(project).findClass("com.example.package.ClassName", GlobalSearchScope.allScope(project))
 ```
 Get PsiMethods by name and resolve their types:
 ```
