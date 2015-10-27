@@ -6,7 +6,7 @@ given FQN = "com.example.package.ClassName#methodName(parameter)"
 
 Get PsiClass:
 ```
-JavaPsiFacade.getInstance(project).findClass("com.example.package.ClassName", GlobalSearchScope.allScope(project))
+JavaPsiFacade.getInstance(project).findClass("com.example.package.ClassName", GlobalSearchScope.projectScope(project))
 ```
 Get PsiMethods by name and resolve their types:
 ```
