@@ -12,3 +12,14 @@ Get PsiMethods by name and resolve their types:
 ```
 aClass.findMethodsByName("method1", true)[1].getParameterList().getParameters()[0].getType()
 ```
+
+## Create FQN
+```
+psiClass.getName()
+((PsiJavaFileImpl) psiClass.getContainingFile()).getPackageName()
+
+
+psiMethod.getName()
+psiMethod.getParameterList().getParameters()[0].getType().getPresentableText()
+psiMethod.getContainingClass()
+```
