@@ -23,3 +23,12 @@ psiMethod.getName()
 psiMethod.getParameterList().getParameters()[0].getType().getPresentableText()
 psiMethod.getContainingClass()
 ```
+
+## Update Graph from Action
+```
+@Override
+public void perform(AnActionEvent e) {
+    // ...
+    getBuilder(e).getPresentationModel().update();
+}
+```
